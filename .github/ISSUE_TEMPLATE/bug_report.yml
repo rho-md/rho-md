@@ -1,0 +1,61 @@
+name: Bug report
+description: Something in Rho MD doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Issues are public: please leave out personal documents, logs and anything private.
+        To send those privately, use **Help › Report a Problem** in the app instead.
+  - type: input
+    id: version
+    attributes:
+      label: Rho MD version
+      description: In the app, Settings › About.
+      placeholder: e.g. 1.4.20
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Device
+      options:
+        - Windows
+        - Mac
+        - Linux
+        - Android
+        - iPhone
+        - iPad
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where you got it
+      options:
+        - rho.md download
+        - Microsoft Store
+        - App Store
+        - Google Play
+        - Snap Store
+        - Not sure
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open a note with a table
+        2. Click into a cell
+        3. ...
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Drag pictures here if they help. Check that nothing private is visible.

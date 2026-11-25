@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report privately from the app
+    url: https://rho.md/docs/en/faq.html#q-my-question-isnt-here--where-do-i-ask
+    about: In Rho MD, choose Help › Report a Problem. Use it for anything with personal documents, logs or account details.
+  - name: Security problem
+    url: https://github.com/rho-md/rho-md/blob/main/SECURITY.md
+    about: Please don't open a public issue for security problems; see how to report them privately.

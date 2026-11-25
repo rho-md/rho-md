@@ -1,0 +1,27 @@
+name: Feature idea
+description: Something you wish Rho MD could do.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: wish
+    attributes:
+      label: What would you like Rho MD to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it let you do?
+      description: The situation where you'd use it, and how you manage today.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where you'd use it
+      multiple: true
+      options:
+        - Windows
+        - Mac
+        - Linux
+        - Android
+        - iPhone
+        - iPad
