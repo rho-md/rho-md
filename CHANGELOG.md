@@ -4,6 +4,17 @@ What changed in each version of Rho MD, newest first. The same history in Englis
 [rho.md/changelog.html](https://rho.md/changelog.html). Get the latest version at [rho.md/download.html](https://rho.md/download.html);
 the app offers updates by itself.
 
+## 1.4.21 — 2026-12-13
+
+**Play audio and video, reorder tabs**
+
+- Drag tabs to reorder them (or Ctrl+Shift+PageUp / PageDown). Right-click a tab › Open in New Window.
+- The Psi page filters by tags, and All Documents puts the documents from every project in one table.
+- New Media plugin: play audio and video in a tab and see them on the Psi page; media files stay on this device and are never synced or uploaded. On Linux, some formats, such as MP4 video, need the gstreamer1.0-libav package.
+- Plain Markdown mode (Settings › General) turns off every plugin, leaving reading and editing. Right-click a Psi folder › Rescan Folder.
+- Canvas: while reading, drag anywhere, even on a card, to move the canvas, and click a card to highlight its links; while editing, a dashed preview shows where a new link will attach, and you can grab either end of a link and drop it on another card.
+- On Linux, an open document now keeps updating when another app saves it again and again. Plus fixes.
+
 ## 1.4.20 — 2026-11-23
 
 **Reopen tabs, a sidebar that slides out**
