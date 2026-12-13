@@ -10,7 +10,7 @@ the app offers updates by itself.
 
 - Drag tabs to reorder them (or Ctrl+Shift+PageUp / PageDown). Right-click a tab › Open in New Window.
 - The Psi page filters by tags, and All Documents puts the documents from every project in one table.
-- New Media plugin: play audio and video in a tab and see them on the Psi page; media files stay on this device and are never synced or uploaded. On Linux, some formats, such as MP4 video, need the gstreamer1.0-libav package.
+- New Media plugin: play audio and video in a tab and see them on the Psi page; media files stay on this device and are never synced or uploaded. On Linux, some formats, such as MP4 video, need the gstreamer1.0-libav package. In the Snap, MP4 video doesn't play yet; MP3 and WebM do.
 - Plain Markdown mode (Settings › General) turns off every plugin, leaving reading and editing. Right-click a Psi folder › Rescan Folder.
 - Canvas: while reading, drag anywhere, even on a card, to move the canvas, and click a card to highlight its links; while editing, a dashed preview shows where a new link will attach, and you can grab either end of a link and drop it on another card.
 - On Linux, an open document now keeps updating when another app saves it again and again. Plus fixes.
